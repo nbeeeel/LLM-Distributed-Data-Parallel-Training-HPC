@@ -14,8 +14,8 @@ import json
 from pathlib import Path
 
 # Configuration for TinyLlama testing
-MODEL_PATH = "/mnt/lustre/nabeel/kamran/TinyLlama-1.1B-Chat-v1.0"
-DATA_PATH = "/mnt/lustre/nabeel/kamran/data"
+MODEL_PATH = "/mnt/lustre/user/TinyLlama-1.1B-Chat-v1.0"
+DATA_PATH = "/mnt/lustre/user/data"
 BATCH_SIZE = 2
 GRADIENT_ACCUMULATION_STEPS = 4
 EPOCHS = 1
