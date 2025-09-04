@@ -32,13 +32,13 @@ The implementation is designed for **high-performance computing (HPC)** environm
 - Configured virtual environment (e.g., `/mnt/lustre/user/llm-env`)  
 - Pre-trained **TinyLlama-1.1B-Chat-v1.0** model  
 - Dataset in JSONL format  
-├── Train.slurm                     # SLURM job script
-├── Data_Parallel_6Node_Training.py # Main training script
-├── README.md                       # Documentation
-├── /mnt/lustre/user/user/
-│   ├── TinyLlama-1.1B-Chat-v1.0/   # Model directory
-│   ├── data/                       # Dataset directory
-│   └── llm-env/                    # Virtual environment
+├── Train.slurm                     # SLURM job script <br>
+├── Data_Parallel_6Node_Training.py # Main training script <br>
+├── README.md                       # Documentation <br>
+├── /mnt/lustre/user/user/ <br>
+│   ├── TinyLlama-1.1B-Chat-v1.0/   # Model directory <br>
+│   ├── data/                       # Dataset directory <br>
+│   └── llm-env/                    # Virtual environment <br>
 
 ### 🚀 Quickstart
 ## 1. Clone Repository
