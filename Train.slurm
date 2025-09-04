@@ -60,7 +60,7 @@ srun --mpi=none --kill-on-bad-exit=1 --cpu-bind=v --accel-bind=g bash -c '
     export TORCH_SHOW_CPP_STACKTRACES=1
 
     # Set Python environment
-    source /mnt/lustre/nabeel/kamran/llm-env/bin/activate
+    source /mnt/lustre/user/llm-env/bin/activate
 
     # Set distributed environment variables
     export RANK=$SLURM_PROCID
@@ -70,7 +70,7 @@ srun --mpi=none --kill-on-bad-exit=1 --cpu-bind=v --accel-bind=g bash -c '
     echo "Starting rank $RANK on $NODE_NAME"
 
     # Change to working directory
-    cd /mnt/lustre/nabeel/kamran/4_data_parallelism_training
+    cd /mnt/lustre/user/4_data_parallelism_training
 
     # Launch training script
     timeout 3600 python3 -u data_parallel_6node.py
@@ -105,8 +105,8 @@ if [ $TRAINING_EXIT_STATUS -eq 0 ]; then
     echo "  - tinyllama_training_${SLURM_JOB_ID}.err"
     echo ""
     echo "Model checkpoints saved in:"
-    echo "  - /mnt/lustre/nabeel/kamran/TinyLlama-1.1B-Chat-v1.0/fsdp_checkpoint/sharded_checkpoint/"
-    echo "  - /mnt/lustre/nabeel/kamran/TinyLlama-1.1B-Chat-v1.0/fsdp_checkpoint/huggingface_model/"
+    echo "  - /mnt/lustre/user/TinyLlama-1.1B-Chat-v1.0/fsdp_checkpoint/sharded_checkpoint/"
+    echo "  - /mnt/lustre/user/TinyLlama-1.1B-Chat-v1.0/fsdp_checkpoint/huggingface_model/"
 elif [ $TRAINING_EXIT_STATUS -eq 124 ]; then
     echo "Training timed out"
     echo "Check log files for details."
